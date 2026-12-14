@@ -2,11 +2,12 @@
 
 A floating dock for the applications you choose, for macOS.
 
-Flache (pronounced "flash") is a small floating icon panel to contain your
-favorite applications, similar to the Mac Dock. But Flache can be dragged
-anywhere on the display, in strip, column or grid format, floating above all
-windows on every desktop. Add and remove applications with a right-click, and
-show or hide Flache with a keyboard combination.
+Flache (misspelled like my stache app and is pronounced "flash") 
+is a small floating icon panel to contain your favorite applications, 
+similar to the Mac Dock. But Flache can be dragged anywhere on the display, 
+in strip, column or grid format, floating above all windows on every 
+desktop. Add and remove applications with a right-click, and show or 
+hide Flache with a keyboard combination.
 
 ### [⬇︎ Download the latest release](https://github.com/spurious-cox/flache/releases/latest)
 

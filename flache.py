@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Flache - a floating dock for the applications you choose - v1.10.1
+"""Flache - a floating dock for the applications you choose - v1.10.2
 
 Flache (pronounced "flash") is a small panel of application icons that
 floats above every window on every Space.  A click opens the application; a
@@ -79,7 +79,7 @@ from Foundation import (
 )
 
 APP_NAME = "Flache"
-APP_VERSION = "1.10.1"
+APP_VERSION = "1.10.2"
 BUNDLE_ID = "com.timmccoy.flache"
 AGENT_PLIST = os.path.expanduser(
     "~/Library/LaunchAgents/%s.plist" % BUNDLE_ID)
@@ -2120,7 +2120,7 @@ class FlacheApp(NSObject):
             item.button().setImage_(image)
         else:
             item.button().setTitle_("F")
-        item.button().setToolTip_("Flache — %s" % current_panel())
+        item.button().setToolTip_("Flache")
 
         menu = NSMenu.alloc().init()
         menu.setAutoenablesItems_(False)
@@ -2399,7 +2399,7 @@ class FlacheApp(NSObject):
     def panelChanged(self):
         """The saved keys now describe a different panel; show it."""
         self.apps = saved_apps()
-        self.status_item.button().setToolTip_("Flache — %s" % current_panel())
+        self.status_item.button().setToolTip_("Flache")
         if self.prefs is not None:
             self.prefs.refresh()
         if self.panel.isVisible():
